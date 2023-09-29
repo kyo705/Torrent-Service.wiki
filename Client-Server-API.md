@@ -458,7 +458,7 @@ content_type : json
 session_id : 6o2knFse3p53ty9dmcQvWAIx1zInP11uCfbm
 
 {
-  "downloadFilePath" : "user/30/file/mission_impossible.mp4
+  "downloadFilePath" : "user/30/file/mission_impossible.mp4"
 }
 ```
 
